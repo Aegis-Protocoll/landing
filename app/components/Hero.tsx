@@ -1,8 +1,8 @@
 "use client"
 
 export default function Hero() {
-  const demoUrl = process.env.NEXT_PUBLIC_DEMO_URL || "#"
-  const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "#"
+  const demoUrl = process.env.NEXT_PUBLIC_DEMO_URL || "https://aegis-protocol-demo.vercel.app"
+  const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/Aegis-Protocoll"
 
   return (
     <section className="relative min-h-screen flex items-center gradient-hero grid-bg pt-16 overflow-hidden">

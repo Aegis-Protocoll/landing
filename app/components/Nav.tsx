@@ -1,8 +1,8 @@
 "use client"
 
 export default function Nav() {
-  const demoUrl = process.env.NEXT_PUBLIC_DEMO_URL || "#"
-  const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "#"
+  const demoUrl = process.env.NEXT_PUBLIC_DEMO_URL || "https://aegis-protocol-demo.vercel.app"
+  const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/Aegis-Protocoll"
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-border-subtle">

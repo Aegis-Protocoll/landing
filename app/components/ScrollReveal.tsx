@@ -16,6 +16,14 @@ export default function ScrollReveal({
   useEffect(() => {
     const el = ref.current
     if (!el) return
+
+    // If element is already in viewport on mount, reveal immediately
+    const rect = el.getBoundingClientRect()
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      el.classList.add("visible")
+      return
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -23,7 +31,7 @@ export default function ScrollReveal({
           observer.unobserve(el)
         }
       },
-      { threshold: 0.15 }
+      { threshold: 0.1 }
     )
     observer.observe(el)
     return () => observer.disconnect()

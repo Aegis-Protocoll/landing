@@ -1,13 +1,13 @@
 "use client"
 
 export default function Footer() {
-  const aegisAddress = process.env.NEXT_PUBLIC_AEGIS_ADDRESS || "0x..."
-  const defiAddress = process.env.NEXT_PUBLIC_DEFI_ADDRESS || "0x..."
-  const explorerAegis = process.env.NEXT_PUBLIC_EXPLORER_AEGIS || "#"
-  const explorerDefi = process.env.NEXT_PUBLIC_EXPLORER_DEFI || "#"
-  const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "#"
-  const demoUrl = process.env.NEXT_PUBLIC_DEMO_URL || "#"
-  const dorahacksUrl = process.env.NEXT_PUBLIC_DORAHACKS_URL || "#"
+  const aegisAddress = process.env.NEXT_PUBLIC_AEGIS_ADDRESS || "0x4299b716F33Be7F43D0Ebf0c1F4863D3fC4b37ec"
+  const defiAddress = process.env.NEXT_PUBLIC_DEFI_ADDRESS || "0xE633d2bBb9D610A3dA777a651C1497257a159557"
+  const explorerAegis = process.env.NEXT_PUBLIC_EXPLORER_AEGIS || "https://testnet-explorer.hsk.xyz/address/0x4299b716F33Be7F43D0Ebf0c1F4863D3fC4b37ec"
+  const explorerDefi = process.env.NEXT_PUBLIC_EXPLORER_DEFI || "https://testnet-explorer.hsk.xyz/address/0xE633d2bBb9D610A3dA777a651C1497257a159557"
+  const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/Aegis-Protocoll"
+  const demoUrl = process.env.NEXT_PUBLIC_DEMO_URL || "https://aegis-protocol-demo.vercel.app"
+  const dorahacksUrl = process.env.NEXT_PUBLIC_DORAHACKS_URL || "https://dorahacks.io/hackathon/2045"
 
   return (
     <footer className="relative bg-black border-t border-border-subtle">

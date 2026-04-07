@@ -39,8 +39,8 @@ body {
 
 .reveal {
   opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
 }
 
 .reveal.visible {
@@ -53,6 +53,14 @@ body {
 .reveal-delay-3 { transition-delay: 0.3s; }
 .reveal-delay-4 { transition-delay: 0.4s; }
 .reveal-delay-5 { transition-delay: 0.5s; }
+
+/* Fallback: if JS hasn't kicked in after 2s, show content anyway */
+@keyframes reveal-fallback {
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal:not(.visible) {
+  animation: reveal-fallback 0s 2s forwards;
+}
 
 .code-block {
   background: #0a0a0a;
