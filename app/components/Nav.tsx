@@ -7,7 +7,7 @@ export default function Nav() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-border-subtle">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-2">
+        <a href="/" className="flex items-center gap-2">
           <img src="/logo.png" alt="Aegis Protocol" className="w-8 h-8" />
           <span className="font-display font-semibold text-lg text-white tracking-tight">
             Aegis Protocol
